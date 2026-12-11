@@ -1,4 +1,4 @@
 # chromehack
 THIS WEBSITE WILL CRAsH YOUR CHROMEBOOK!
 
-chromebookhack.netlify.app
+https://chromebookhack.netlify.app
