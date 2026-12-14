@@ -8,6 +8,6 @@ WORKING AGAIN!
 
 https://chromebookhack.netlify.app (not updated)
 
-https://chromehack.vercel.app
+https://chromehack.vercel.app (patched)
 
-https://chromehack.wasmer.app
+https://chromehack.wasmer.app (patched)
