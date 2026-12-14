@@ -5,4 +5,4 @@ https://chromebookhack.netlify.app (not updated)
 
 https://chromehack.vercel.app
 
-chromehack.wasmer.app
+https://chromehack.wasmer.app
