@@ -1,5 +1,6 @@
 # chromehack
-THIS WEBSITE WILL CRAsH YOUR CHROMEBOOK!
+THIS WEBSITE WILL CRASH YOUR CHROMEBOOK!
+NOT WORKING/PATCHED (working on fix)
 
 https://chromebookhack.netlify.app (not updated)
 
